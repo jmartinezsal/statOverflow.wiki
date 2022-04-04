@@ -27,7 +27,7 @@ StatOverflow, a Stack Overflow clone, will be a website were users that play Eld
 * The answer with the most upvotes will be displayed on the top of the page (other answers will follow depending on the upvote/downvote) 
 
 
-##Bonus
+## Bonus
 ## 5. Commenting on questions/answers
 * Users that are logged in will be able to respond through comments on questions/answers when pressing button
 * Logged in users can edit and delete their own comments
