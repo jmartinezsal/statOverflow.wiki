@@ -29,7 +29,7 @@ StatOverflow, a Stack Overflow clone, will be a website were users that play Eld
 * All users can view answers of questions
 
 
-## 4. Users will be able to upvote/downvote an answer
+## 5. Users will be able to upvote/downvote an answer
 * Users that are logged in will be able to answer questions when pressing button
 * If you are not logged in and click on answer question button will redirected to 'log-in menu'
 * The answer with the most upvotes will be displayed on the top of the page (other answers will follow depending on the upvote/downvote) 
@@ -39,10 +39,10 @@ StatOverflow, a Stack Overflow clone, will be a website were users that play Eld
 * Logged in users can edit and delete their own comments
 * If you are not logged in and click on answer question button will redirected to 'log-in menu'
 
-## 5. Questions category to filter questions
+## 7. Questions category to filter questions
 * User does **not** have to be logged-in to be able to filter through categories 
 
-## 6. Answers can add a video tutorial 
+## 8. Answers can add a video tutorial 
 * Users that are logged in will be able to add videos by pressing button
 * If you are not logged in and click on answer question button will redirected to 'log-in menu'
 
