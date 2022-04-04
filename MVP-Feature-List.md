@@ -12,6 +12,7 @@ StatOverflow, a Stack Overflow clone, will be a website were users that play Eld
 ** Name of the character
 ** Image of the character 
 ** Level of the character 
+**Other stats to be determined
 
 
 ## 3. Ask questions about different bosses, materials, armors (.etc)
