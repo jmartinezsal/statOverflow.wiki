@@ -9,10 +9,10 @@ StatOverflow, a Stack Overflow clone, will be a website were users that play Eld
 
 ## 2. Create profile for user's character (form)
 * Only users that are logged in will be able to create characters for their profile, so guests will not be able to see profile/character
-** Name of the character
-** Image of the character 
-** Level of the character 
-**Other stats to be determined
+* *  Name of the character
+* * Image of the character 
+* * Level of the character 
+* *Other stats to be determined
 
 
 ## 3. Ask questions about different bosses, materials, armors (.etc)
