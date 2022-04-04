@@ -28,7 +28,6 @@ StatOverflow, a Stack Overflow clone, will be a website were users that play Eld
 * If you are not logged in and click on answer question button will redirected to 'log-in menu'
 * All users can view answers of questions
 
-
 ## 5. Users will be able to upvote/downvote an answer
 * Users that are logged in will be able to answer questions when pressing button
 * If you are not logged in and click on answer question button will redirected to 'log-in menu'
