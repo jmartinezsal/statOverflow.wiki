@@ -8,13 +8,44 @@ StatOverflow, a Stack Overflow clone, will be a website were users that play Eld
 * Logged-out users are directed to the homepage which displays questions and buttons for logging in and creating a new account.
 
 ## 2. Create profile for user's character (form)
-* Only users that are logged in will be able to create characters for their profile 
+* Only users that are logged in will be able to create characters for their profile, so guests will not be able to see profile/character
 ** Name of the character
 ** Image of the character 
 ** Level of the character 
 
+
 ## 3. Ask questions about different bosses, materials, armors (.etc)
-* Users that are 
+* Users that are logged in will be able to ask questions 
+* Users can add any questions (with text, images, etc.) and will show up in their profile through button
+* If you are not logged in and click on adding a question button will redirected to 'log-in menu'
+
+## 4. Answering questions 
+* Users that are logged in will be able to answer questions when pressing button
+* If you are not logged in and click on answer question button will redirected to 'log-in menu'
+
+## 4. Users will be able to upvote/downvote an answer
+* Users that are logged in will be able to answer questions when pressing button
+* If you are not logged in and click on answer question button will redirected to 'log-in menu'
+* The answer with the most upvotes will be displayed on the top of the page (other answers will follow depending on the upvote/downvote) 
+
+## 6. Commenting on questions/answers
+* Users that are logged in will be able to respond through comments on questions/answers when pressing button
+* If you are not logged in and click on answer question button will redirected to 'log-in menu'
+
+## 5. Questions category to filter questions
+* User does **not** have to be logged-in to be able to filter through categories 
+
+## 6. Answers can add a video tutorial 
+* Users that are logged in will be able to add videos by pressing button
+* If you are not logged in and click on answer question button will redirected to 'log-in menu'
+
+
+
+
+
+
+## Bonus. Map of the whole game 
+
 
 
 
