@@ -33,6 +33,13 @@
     *So that I can easily log out to keep my information secure. 
 
 ## statOverFlow Features
+
+## viewing
+### viewing questions, answers and votes.
+* As a user or guest I would like to easily access a list of content.
+ * When I am on the questions page I would like to see the highest voted questions first.
+ * I would like to be able to view a question and it's answer by id: /questions/:id.
+
 ### Create and Answer Questions
 * As a logged in user, I want to be able to ask questions and answer questions from other users. 
   *When I'm on the /questions/new page:
@@ -47,11 +54,6 @@
   * To discover more relevant results.
    (maybe) reputation system to determine higher credibility in the content, based on upvote/downvote amount.
 
-## viewing
-### viewing questions, answers and votes.
-* As a user or guest I would like to easily access a list of content.
- * When I am on the questions page I would like to see the highest voted questions first.
- * I would like to be able to view a question and it's answer by id: /questions/:id.
 
 ## updating and deleting
 ### updating or removing questions and answers
