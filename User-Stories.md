@@ -37,7 +37,29 @@
 * As a logged in user, I want to be able to ask questions and answer questions from other users. 
   *When I'm on the /questions/new page:
    * I can write a title, content and submit a new question for the community to see. 
-    * So I can share any hardships with the game or provide tips for others to advance in the game. 
+    * So I can share any hardships with the game or provide tips for others to advance in the game.
+
+## voting
+### Vote and downvote questions and answers.
+* As a user of the site I would like the ability to upvote (like) or downvote (dislike) questions and answers on the site depending on the merit i deem them to have.
+  * to display the merit that users consider them to have.
+* I would also like the ability to order results by the amount of positive votes.
+  * To discover more relevant results.
+   (maybe) reputation system to determine higher credibility in the content, based on upvote/downvote amount.
+
+## viewing
+### viewing questions, answers and votes.
+* As a user or guest I would like to easily access a list of content.
+ * When I am on the questions page I would like to see the highest voted questions first.
+ * I would like to be able to view a question and it's answer by id: /questions/:id.
+
+## updating and deleting
+### updating or removing questions and answers
+* As a logged in user, I want to be able to modify previously asked questions or proposed answers that belong to myself.
+  * For the pages of questions and answers that could display a clickable button for editing and one for removing content.
+  * To keep information as relevant as possible and edit mistakes that were made.
+
+
 
 
 
