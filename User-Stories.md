@@ -4,7 +4,7 @@
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
  *When I'm on the /signup page:
   * I would like to be able to enter my user name, name, email, password and confirm my password.
-  * I would like to be logged in and redirected to profile.
+  *I would like to be logged in and redirected to profile.
    * So that the process seems to be fluid
   * When I enter my information and it is invalid:
    *I would like the website to tell me which information is incorrect and to keep all the values of my input if they are correct (except my password)
