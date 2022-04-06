@@ -20,4 +20,26 @@
    *I would like the website to tell me which information is incorrect and to repopulate all the values of my form if they are correct (except my password)
     * So that I can try again and input correct information without redoing the entire form.
 
+### Demo user
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+ * When I'm on either /signup or /login pages:
+  * I can click on a Demo User button to log me in, which grants me access as a normal user. 
+  * So that I can test the sites functionality and features without needing to enter information. 
+
+### Log Out
+* As a logged in user, if I want to log out from the website, I would want an accessible button to do so (top of the page) 
+  * While on any page of the site: 
+   * I can log out my account and be redirected to the home page of the website
+    *So that I can easily log out to keep my information secure. 
+
+## statOverFlow Features
+### Create and Answer Questions
+* As a logged in user, I want to be able to ask questions and answer questions from other users. 
+  *When I'm on the /questions/new page:
+   * I can write a title, content and submit a new question for the community to see. 
+    * So I can share any hardships with the game or provide tips for others to advance in the game. 
+
+
+
+
 
