@@ -1,8 +1,9 @@
 # Welcome to the statOverflow wiki!
+![StatOverflow-logo ](https://user-images.githubusercontent.com/96754787/162332439-acbf58ba-2dd4-4d5e-bf2e-9c66896b2fd5.png)
+
 StatOverflow, will be a domain where enthusiasts of the popular game, _Elden Ring_, can interact with one another to learn tips/tricks, guides and other features. The community that is logged-in can publicly share questions, advice, videos and more.  
 
 This is a clone website based on, [Stack Overflow](https://stackoverflow.com/).
-![](https://app-academy.slack.com/files/U02PLTXBY86/F03A0PBJ171/image.png)
 ## [MVP Feature List](https://github.com/jmartinezsal/statOverflow/wiki/MVP-Feature-List)
 Lists of features for the minimum viable product, MVP
 
