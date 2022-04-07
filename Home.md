@@ -1,5 +1,5 @@
 # Welcome to the statOverflow wiki!
-<p lign="center">
+<p align="center">
   <img src="https://user-images.githubusercontent.com/96754787/162332439-acbf58ba-2dd4-4d5e-bf2e-9c66896b2fd5.png">
 </p>
 
