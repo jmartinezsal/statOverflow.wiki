@@ -33,8 +33,6 @@ Upvoting and downvoting on answers to determine the quality of responses.
 
 * GET - /:id/answers
 * POST - /:id/answers
-* PUT - /:id/answers/
-* DELETE - /:id/
 
 ## /logout
 Logs the user out of the site and returns them to the root page.
