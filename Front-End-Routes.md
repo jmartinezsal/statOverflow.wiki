@@ -17,18 +17,24 @@ The questions page is displayed on the main route mainly for users that are not 
 
 * GET - /
 * POST - /new
-* PUT - /:id/edit
-* DELETE - /:id/delete
+* PUT - /:id/
+* DELETE - /
 
 ## /:id/answers
 Displays the answers of particular answers by id
 
 * GET - /:id
 * POST - /:id/new
-* PUT - /:id/answers/edit
-* DELETE - /:id/answers/delete
+* PUT - /:id/answers/:id
+* DELETE - /:id/answers/
 
-## voting?
+## /:id/answers
+Upvoting and downvoting on answers to determine the quality of responses.
+
+* GET - /:id/answers
+* POST - /:id/answers
+* PUT - /:id/answers/
+* DELETE - /:id/
 
 ## /logout
 Logs the user out of the site and returns them to the root page.
