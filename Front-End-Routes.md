@@ -7,7 +7,7 @@ Allows for new users to signup on the website.
 * POST - /signup
 
 ## /login:
-Allows current users to login and brings them to the topquestions area of their profile page.
+Allows current users to login and brings them to the topquestions area of their profile page. There will also be a demo user button which signs a user up with random credentials and signs them in for the purpose of quickly demoing the website.
 
 * POST - /topquestions
 * GET - /topquestions
