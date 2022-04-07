@@ -13,7 +13,7 @@ Lists of features for the minimum viable product, MVP
 List of all the user stories for our MVP Feature List and its acceptance criteria for each feature
 
 ## [Database Schema](https://github.com/jmartinezsal/statOverflow/wiki/Database-Schema) 
-Schema of the PSQL database for StatOverflow/
+Schema of the PSQL database for StatOverflow
 
 ## [API Documentation](https://github.com/jmartinezsal/statOverflow/wiki/API-Documentation)
 API routes that return JSON data and will be used by the frontend routes to be able access the database from the backend
