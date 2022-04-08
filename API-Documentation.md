@@ -4,7 +4,7 @@
   ### create a user
  POST "users"
   ### edit a user profile for authorized user
- PUT/PATCH "users/:id"
+ PUT/PATCH "api/users/:id"
   ### delete a user profile for authorized user
  DELETE "users/:id"
 
@@ -14,26 +14,26 @@
   ### post a question
  POST "/questions"
   ### delete a question for authorized user
- DELETE "/question/:id"
+ DELETE "api/question/:id"
   ### edit a question for authorized user
- PUT/PATCH "/questions/:id"
+ PUT/PATCH "api/questions/:id"
 
 ## Answers API
   ### submit an answer
- POST "questions/:id/answers"
+ POST "api/questions/:id/answers"
   ### edit an answer for authorized user
- PUT/PATCH "answers/:id"
+ PUT/PATCH "api/answers/:id"
   ### delete an answer for authorized user
- DELETE "answers/:id"
+ DELETE "api/answers/:id"
 
 ## UpVotes API
   ### submit an UpVote
- POST "questions/:id/upVotes"
+ POST "api/questions/:id/upVotes"
   ### delete an UpVote for authorized user
- DELETE "upvotes/:id"
+ DELETE "api/upvotes/:id"
 
 ## Downvotes API
   ### submit a DownVote
- POST "questions/:id/downVotes"
+ POST "api/questions/:id/downVotes"
   ### delete a DownVote for authorized user
- DELETE "downVotes/:id"
+ DELETE "api/downVotes/:id"
