@@ -37,7 +37,7 @@
 ## viewing
 ### viewing questions, answers and votes.
 * As a user or guest I would like to easily access a list of content.
-  * When I am on the questions page I would like to see the highest voted questions first.
+  * When I am on the questions page I would like to see the questions with the most answers first.
   * I would like to be able to view a question and it's answer by id: /questions/:id.
 
 ### Create and Answer Questions
