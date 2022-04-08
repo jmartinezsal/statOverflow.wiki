@@ -1,19 +1,19 @@
 # Front-End Routes
 
-## /signup:
+## <code>/signup: </code>
 Allows for new users to signup on the website.
 
 * GET - /signup
 * POST - /signup
 
-## /login:
+## <code>/login: </code>
 Allows current users to login and brings them to the topquestions area of their profile page. There will also be a demo user button which signs a user up with random credentials and signs them in for the purpose of quickly demoing the website.
 
 * GET - /login
 * POST - /login
 
 
-## /:id
+## <code>/:id </code>
 The questions page is displayed on the main route mainly for users that are not yet members
 
 * GET - /
@@ -21,7 +21,7 @@ The questions page is displayed on the main route mainly for users that are not 
 * PUT - /:id/
 * DELETE - /
 
-## /:id/answers
+## <code>/:id/answers</code>
 Displays the answers of particular answers by id
 
 * GET - /:id
@@ -29,13 +29,13 @@ Displays the answers of particular answers by id
 * PUT - /:id/answers/:id
 * DELETE - /:id/answers/
 
-## /:id/answers
+## <code>/:id/answers</code>
 Upvoting and downvoting on answers to determine the quality of responses.
 
 * GET - /:id/answers
 * POST - /:id/answers
 
-## /logout
+## <code>/logout</code>
 Logs the user out of the site and returns them to the root page.
 
 * POST = /
