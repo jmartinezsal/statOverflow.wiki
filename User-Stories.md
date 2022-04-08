@@ -40,11 +40,11 @@
   * When I am on the questions page I would like to see the questions with the most answers first.
   * I would like to be able to view a question and it's answer by id: /questions/:id.
 
-### Create and Answer Questions
+### Questions (CRUD)
 * As a logged in user, I want to be able to ask questions and answer questions from other users. 
   * When I'm on the /questions/new page:
   * I can write a title, content and submit a new question for the community to see. 
-  * So I can share any hardships with the game or provide tips for others to advance in the game.
+   * So I can share any hardships with the game or provide tips for others to advance in the game.
 
 ## Voting
 ### Vote and downvote questions and answers.
