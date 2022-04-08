@@ -37,14 +37,27 @@
 ## viewing
 ### viewing questions, answers and votes.
 * As a user or guest I would like to easily access a list of content.
-  * When I am on the questions page I would like to see the questions with the most answers first.
-  * I would like to be able to view a question and it's answer by id: /questions/:id.
+  * When I am on the questions page I would like to see the questions, include the answers and likes to those answers, with the most answers first.
+  * I would like to be able to view a question and its answer by id: /questions/:id.
 
-### Questions (CRUD)
+### Questions
 * As a logged in user, I want to be able to ask questions and answer questions from other users. 
-  * When I'm on the /questions/new page:
-  * I can write a title, content and submit a new question for the community to see. 
-   * So I can share any hardships with the game or provide tips for others to advance in the game.
+  * When I'm on the /new form page:
+    * I can write a title, content and submit a new question for the community to see, if all the data is valid; if not valid show errors.
+      * So I can share any hardships with the game or provide tips for others to advance in the game.
+  * I can edit a title, content and submit/cancel the edit for a previously asked question that belongs to me for the community to see if all the data is valid; if not valid show errors.
+    * So I can update any mistakes or clarify anything to help the community understand my questions more.
+  * I can delete a previously asked question that belongs to me by clicking a delete button and reconfirming/cancelling the delete request.  
+
+## Answers 
+* As a logged in user, I want to be able to answer questions from other users. 
+  * When I'm on the /:id/answers:
+    * I can write a content and submit a new answer for questions so community can see if all the data is valid; if not valid show errors.
+      * So I can allow other in the community to be able to share their experience 
+  * I can edit content and submit/cancel the edit for a previously asked answer that belongs to me for the community to see if all the data is valid; if not valid show errors.
+    * So I can update any mistakes or clarify anything to help the community understand my answer more.
+  * I can delete a previously asked answer that belongs to me by clicking a delete button and reconfirming/cancelling the delete request.  
+
 
 ## Voting
 ### Vote and downvote questions and answers.
@@ -55,8 +68,3 @@
    (maybe) reputation system to determine higher credibility in the content, based on upvote/downvote amount.
 
 
-## updating and deleting
-### updating or removing questions and answers
-* As a logged in user, I want to be able to modify previously asked questions or proposed answers that belong to myself.
-  * For the pages of questions and answers that could display a clickable button for editing and one for removing content.
-  * To keep information as relevant as possible and edit mistakes that were made.
